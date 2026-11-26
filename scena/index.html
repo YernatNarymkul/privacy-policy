@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Политика конфиденциальности — Scena</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f6f3ef;
+      --card: #ffffff;
+      --text: #1c1917;
+      --muted: #57534e;
+      --accent: #5b21b6;
+      --line: #e7e5e4;
+    }
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.6;
+    }
+    body { padding: 24px 16px 64px; }
+    .wrap { max-width: 740px; margin: 0 auto; }
+    header, .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 24px;
+      margin-bottom: 16px;
+    }
+    .brand { margin: 0 0 4px; font-size: 1.4rem; font-weight: 650; }
+    .sub { margin: 0; color: var(--muted); }
+    nav { margin-top: 16px; display: flex; flex-wrap: wrap; gap: 8px 16px; }
+    nav a, .lang a { color: var(--accent); }
+    h1 { font-size: 1.7rem; line-height: 1.3; margin: 0 0 8px; }
+    h2 { font-size: 1.15rem; margin: 28px 0 8px; }
+    p, li { color: #292524; }
+    .meta { color: var(--muted); margin: 0 0 16px; }
+    .lang { margin: 0 0 16px; color: var(--muted); }
+    ul { padding-left: 1.2em; }
+    footer { margin-top: 8px; color: var(--muted); font-size: 0.95rem; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <p class="brand">Scena</p>
+      <p class="sub">Visio Apps</p>
+      <nav>
+        <a href="#ru">Русский</a>
+        <a href="#en">English</a>
+        <a href="#kk">Қазақша</a>
+      </nav>
+    </header>
+
+    <article class="card" id="ru">
+      <p class="lang"><a href="#ru">Русский</a> · <a href="#en">English</a> · <a href="#kk">Қазақша</a></p>
+      <h1>Политика конфиденциальности</h1>
+      <p class="meta">Дата вступления в силу: 26 ноября 2026 г.</p>
+
+      <p>Настоящая Политика конфиденциальности описывает, как обрабатывается информация при использовании мобильного приложения Scena (далее — «Приложение»), пакет <code>com.yernat.scena</code>. Разработчик Приложения — Visio Apps (Ернат Нарымкул, Алматы, Казахстан).</p>
+      <p>Scena помогает собрать текстовый промпт для ИИ-видео (персонаж, место, действие, камера, свет) и скопировать его или поделиться файлом. Приложение само видео не генерирует и не отправляет текст на серверы разработчика. Регистрация и аккаунт не требуются, собственного сервера у разработчика нет.</p>
+
+      <h2>1. Какие данные остаются на вашем устройстве</h2>
+      <p>Разработчик не собирает, не получает и не хранит на своих серверах персональные данные пользователей. На устройстве Приложение может сохранять только то, что нужно для его работы:</p>
+      <ul>
+        <li><strong>Проекты и настройки.</strong> Сценарии, фразы, имя в профиле, язык интерфейса, тема оформления и другие настройки хранятся локально (в том числе через Shared Preferences). Они не отправляются разработчику.</li>
+        <li><strong>Фото профиля.</strong> По желанию вы можете выбрать снимок из галереи или сделать его камерой. Фото копируется в папку документов Приложения и используется только как аватар в профиле. Разработчику оно не передаётся.</li>
+        <li><strong>Файлы, которыми вы делитесь.</strong> Вы можете скопировать готовый промпт или отправить файл проекта (<code>.promptcanvas</code>, текст или JSON) через системное меню «Поделиться». Такой обмен запускаете только вы, и данные уходят выбранному вами приложению или человеку, а не на сервер Scena. Точно так же вы можете открыть или импортировать файл проекта на устройство.</li>
+      </ul>
+      <p>Эти данные можно удалить, стерши проекты и фото в Приложении или удалив само Приложение.</p>
+
+      <h2>2. Реклама Google AdMob и согласие</h2>
+      <p>В Приложении показывается межстраничная реклама Google AdMob (как правило, после копирования или экспорта промпта, не на холсте и не во время редактирования). Для показа рекламы используется идентификатор рекламы Android (Advertising ID), а в регионах, где это требуется, Приложение запрашивает согласие через форму Google User Messaging Platform (UMP). Если согласие не получено, реклама не запрашивается.</p>
+      <p>Разработчик не получает от AdMob ваши имя, электронную почту или содержимое проектов. Сам сервис Google AdMob (Google) может автоматически собирать и использовать, в частности:</p>
+      <ul>
+        <li>IP-адрес устройства, по которому иногда оценивается приблизительное местоположение;</li>
+        <li>сведения о взаимодействии с приложением и рекламой (запуск, нажатия, просмотры);</li>
+        <li>диагностическую информацию о работе приложения и SDK;</li>
+        <li>идентификаторы устройства и аккаунта, включая рекламный идентификатор Android и App Set ID.</li>
+      </ul>
+      <p>По данным Google, эти сведения используются для рекламы, аналитики и предотвращения мошенничества, а передача шифруется по протоколу TLS. Подробнее см. <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">раздел Google о раскрытии данных в Play</a> и <a href="https://policies.google.com/technologies/partner-sites">политику Google о данных, которые сайты и приложения собирают при использовании сервисов Google</a>. Общая политика конфиденциальности Google: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>.</p>
+      <p>Рекламный идентификатор можно сбросить или удалить в настройках Android. Мы не продаём ваши персональные данные.</p>
+
+      <h2>3. Разрешения устройства</h2>
+      <p>Приложение запрашивает доступ в Интернет (для рекламы), а также — только если вы сами добавляете фото профиля — доступ к камере и к снимкам на устройстве. Геолокацию Приложение не запрашивает.</p>
+
+      <h2>4. Аналитика и журналы сбоев</h2>
+      <p>Собственные SDK аналитики и сбора сбоев (например, Firebase Analytics или Crashlytics) в Приложении не подключены. Диагностические данные, связанные с рекламой, может собирать Google Mobile Ads SDK, как указано выше.</p>
+
+      <h2>5. Дети</h2>
+      <p>Приложение не предназначено для детей младше 13 лет, и мы сознательно не собираем данные таких детей. Если вам ещё нет 18 лет, пользуйтесь Приложением с согласия родителя или законного представителя, если этого требует применимое право.</p>
+
+      <h2>6. Изменения политики</h2>
+      <p>Политика может периодически обновляться. Актуальная версия всегда публикуется на этой странице. Изменения вступают в силу с даты публикации, указанной в начале документа, либо с новой даты, которая появится здесь.</p>
+
+      <h2>7. Контакты</h2>
+      <p>Если у вас есть вопросы об этой Политике, напишите нам:</p>
+      <p>Visio Apps<br>Ернат Нарымкул<br>Алматы, Казахстан<br>Email: <a href="mailto:narymkul@icloud.com">narymkul@icloud.com</a></p>
+    </article>
+
+    <article class="card" id="en">
+      <p class="lang"><a href="#ru">Русский</a> · <a href="#en">English</a> · <a href="#kk">Қазақша</a></p>
+      <h1>Privacy Policy</h1>
+      <p class="meta">Effective date: 26 November 2026</p>
+
+      <p>This Privacy Policy explains how information is handled when you use the Scena mobile app (the “App”), package ID <code>com.yernat.scena</code>. The App is developed by Visio Apps (Yernat Narymkul, Almaty, Kazakhstan).</p>
+      <p>Scena helps you compose a text prompt for AI video tools (character, place, action, camera, light) and copy it or share it as a file. The App does not generate video itself and does not send your prompts to the developer’s servers. There is no registration or account, and the developer does not operate a backend for the App.</p>
+
+      <h2>1. Information that stays on your device</h2>
+      <p>The developer does not collect, receive, or store users’ personal data on our servers. The App may keep on your device only what it needs to work:</p>
+      <ul>
+        <li><strong>Projects and settings.</strong> Your scenes, phrases, profile display name, interface language, theme, and other preferences are stored locally (including in Shared Preferences). They are not sent to the developer.</li>
+        <li><strong>Profile photo.</strong> If you choose, you can pick an image from your gallery or take one with the camera. The photo is copied into the App’s documents folder and used only as your in-app avatar. It is not uploaded to the developer.</li>
+        <li><strong>Files you share.</strong> You can copy a finished prompt or share a project file (<code>.promptcanvas</code>, plain text, or JSON) through the device’s system share sheet. You start that transfer, and the content goes to the app or person you choose — not to a Scena server. You can also open or import a project file onto the device.</li>
+      </ul>
+      <p>You can remove this information by deleting projects or the photo in the App, or by uninstalling the App.</p>
+
+      <h2>2. Google AdMob advertising and consent</h2>
+      <p>The App shows Google AdMob interstitial ads (typically after you copy or export a prompt, not on the canvas and not while you are editing). Ads use the Android Advertising ID. In regions where consent is required, the App asks for it through the Google User Messaging Platform (UMP) form. If consent is not obtained, ads are not requested.</p>
+      <p>The developer does not receive your name, email address, or project contents from AdMob. Google AdMob (Google) may automatically collect and use, among other things:</p>
+      <ul>
+        <li>the device’s IP address, which may be used to estimate approximate location;</li>
+        <li>app and ad interaction information (such as app launches, taps, and views);</li>
+        <li>diagnostic information about the App and the SDK;</li>
+        <li>device and account identifiers, including the Android Advertising ID and App Set ID.</li>
+      </ul>
+      <p>According to Google, this information is used for advertising, analytics, and fraud prevention, and is encrypted in transit with TLS. See <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">Google’s Play data disclosure for the Mobile Ads SDK</a> and <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from sites or apps that use Google services</a>. Google’s privacy policy: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>.</p>
+      <p>You can reset or delete the Advertising ID in Android settings. We do not sell your personal information.</p>
+
+      <h2>3. Device permissions</h2>
+      <p>The App uses Internet access (for ads). It requests camera and photo access only if you add a profile photo. The App does not request device location permission.</p>
+
+      <h2>4. Analytics and crash reporting</h2>
+      <p>The App does not include a first-party analytics or crash SDK such as Firebase Analytics or Crashlytics. Diagnostic data related to ads may be collected by the Google Mobile Ads SDK, as described above.</p>
+
+      <h2>5. Children</h2>
+      <p>The App is not directed to children under 13, and we do not knowingly collect data from children under 13. If you are under 18, you should use the App with a parent or guardian’s consent where required by applicable law.</p>
+
+      <h2>6. Changes to this policy</h2>
+      <p>This Privacy Policy may be updated from time to time. The current version is always published on this page. Changes take effect on the date shown at the top, or on a new date posted here.</p>
+
+      <h2>7. Contact</h2>
+      <p>If you have questions about this Policy, contact us:</p>
+      <p>Visio Apps<br>Yernat Narymkul<br>Almaty, Kazakhstan<br>Email: <a href="mailto:narymkul@icloud.com">narymkul@icloud.com</a></p>
+    </article>
+
+    <article class="card" id="kk">
+      <p class="lang"><a href="#ru">Русский</a> · <a href="#en">English</a> · <a href="#kk">Қазақша</a></p>
+      <h1>Құпиялылық саясаты</h1>
+      <p class="meta">Күшіне енген күні: 26 қараша 2026 ж.</p>
+
+      <p>Осы Құпиялылық саясаты Scena мобильді қосымшасын (бұдан әрі — «Қосымша», пакет идентификаторы <code>com.yernat.scena</code>) пайдаланған кезде ақпараттың қалай өңделетінін түсіндіреді. Қосымшаны Visio Apps (Ернат Нарымқұл, Алматы, Қазақстан) әзірлеген.</p>
+      <p>Scena ЖИ-бейне құралдарына арналған мәтіндік промптты (кейіпкер, орын, әрекет, камера, жарық) құрастыруға және оны көшіруге немесе файл ретінде бөлісуге көмектеседі. Қосымшаның өзі бейне генерацияламайды және мәтінді әзірлеуші серверлеріне жібермейді. Тіркелгі мен аккаунт қажет емес, әзірлеушінің өз сервері жоқ.</p>
+
+      <h2>1. Құрылғыңызда қалатын деректер</h2>
+      <p>Әзірлеуші пайдаланушылардың дербес деректерін өз серверлерінде жинамайды, қабылдамайды және сақтамайды. Қосымша құрылғыда тек жұмысқа қажетті деректерді сақтай алады:</p>
+      <ul>
+        <li><strong>Жобалар мен баптаулар.</strong> Сценарийлер, сөз тіркестері, профиздегі есім, интерфейс тілі, тема және басқа баптаулар жергілікті түрде сақталады (соның ішінде Shared Preferences арқылы). Олар әзірлеушіге жіберілмейді.</li>
+        <li><strong>Профиль фотосы.</strong> Қалауыңызша галереядан сурет таңдауға немесе камерамен түсіруге болады. Фото Қосымша құжаттар қалтасына көшіріліп, тек аватар ретінде қолданылады. Әзірлеушіге жіберілмейді.</li>
+        <li><strong>Бөлісетін файлдар.</strong> Дайын промптты көшіруге немесе жоба файлын (<code>.promptcanvas</code>, мәтін немесе JSON) құрылғының «Бөлісу» мәзірі арқылы жіберуге болады. Бұл әрекетті тек сіз бастайсыз, деректер сіз таңдаған қосымшаға немесе адамға кетеді, Scena серверіне емес. Сол сияқты жоба файлын құрылғыға ашып немесе импорттай аласыз.</li>
+      </ul>
+      <p>Бұл деректерді Қосымшадағы жобалар мен фотоны өшіру арқылы немесе Қосымшаның өзін жою арқылы жоюға болады.</p>
+
+      <h2>2. Google AdMob жарнамасы және келісім</h2>
+      <p>Қосымшада Google AdMob аралық жарнамасы көрсетіледі (әдетте промптты көшіргеннен немесе экспорттағаннан кейін, кенепте немесе өңдеу кезінде емес). Жарнама үшін Android жарнама идентификаторы (Advertising ID) пайдаланылады. Келісім талап етілетін өңірлерде Қосымша оны Google User Messaging Platform (UMP) нысаны арқылы сұрайды. Келісім алынбаса, жарнама сұралмайды.</p>
+      <p>Әзірлеуші AdMob-тан сіздің есіміңізді, электрондық поштаңызды немесе жоба мазмұнын алмайды. Google AdMob (Google) автоматты түрде, атап айтқанда, мыналарды жинап, пайдалана алады:</p>
+      <ul>
+        <li>құрылғының IP-мекенжайы (шамамен орналасқан жерді бағалау үшін қолданылуы мүмкін);</li>
+        <li>қосымша және жарнамамен өзара әрекет туралы мәліметтер (іске қосу, түрту, көру);</li>
+        <li>қосымша мен SDK жұмысына қатысты диагностикалық ақпарат;</li>
+        <li>құрылғы және аккаунт идентификаторлары, соның ішінде Android Advertising ID және App Set ID.</li>
+      </ul>
+      <p>Google мәліметінше, бұл ақпарат жарнама, аналитика және алаяқтықтың алдын алу үшін пайдаланылады және TLS арқылы шифрланып беріледі. Толығырақ: <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">Google-дың Play деректерін ашу бөлімі</a> және <a href="https://policies.google.com/technologies/partner-sites">Google қызметтерін пайдаланатын сайттар мен қосымшалардағы деректер саясаты</a>. Google құпиялылық саясаты: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>.</p>
+      <p>Жарнама идентификаторын Android баптауларында қалпына келтіруге немесе жоюға болады. Біз сіздің дербес деректеріңізді сатпаймыз.</p>
+
+      <h2>3. Құрылғы рұқсаттары</h2>
+      <p>Қосымша интернетке қол жеткізеді (жарнама үшін). Камера мен суреттерге рұқсат тек профиль фотосын қосқанда сұралады. Қосымша геолокация рұқсатын сұрамайды.</p>
+
+      <h2>4. Аналитика және ақау журналдары</h2>
+      <p>Қосымшада Firebase Analytics немесе Crashlytics сияқты жеке аналитика және ақау жинау SDK-лары жоқ. Жарнамаға қатысты диагностикалық деректерді жоғарыда көрсетілгендей Google Mobile Ads SDK жинауы мүмкін.</p>
+
+      <h2>5. Балалар</h2>
+      <p>Қосымша 13 жасқа толмаған балаларға арналмаған, және біз мұндай балалардың деректерін әдейі жинамаймыз. 18 жасқа толмаған болсаңыз, қолданыстағы заң талап етсе, ата-анаңыздың немесе қорғаншыңыздың келісімімен пайдаланыңыз.</p>
+
+      <h2>6. Саясаттың өзгеруі</h2>
+      <p>Саясат мезгіл-мезгіл жаңартылуы мүмкін. Өзекті нұсқасы осы бетте жарияланады. Өзгерістер құжаттың басында көрсетілген күннен немесе осында қойылған жаңа күннен бастап күшіне енеді.</p>
+
+      <h2>7. Байланыс</h2>
+      <p>Осы Саясат туралы сұрақтарыңыз болса, бізге жазыңыз:</p>
+      <p>Visio Apps<br>Ернат Нарымқұл<br>Алматы, Қазақстан<br>Email: <a href="mailto:narymkul@icloud.com">narymkul@icloud.com</a></p>
+    </article>
+
+    <footer>
+      <p>© 2026 Visio Apps</p>
+    </footer>
+  </main>
+</body>
+</html>
